@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 @font-face {
     font-family: 'Whimsy', 'Roboto';
     src: url(whimsy/WhimsyTT.ttf);
@@ -33,4 +37,9 @@ main {
 #third {
     grid-column: 1/4;
     grid-row: 3/4;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
 }
