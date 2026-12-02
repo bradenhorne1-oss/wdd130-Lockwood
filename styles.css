@@ -1,5 +1,11 @@
+@font-face {
+    font-family: 'Whimsy', 'Roboto';
+    src: url(whimsy/WhimsyTT.ttf);
+}
+
 body {
     margin: 0 auto;
+    max-width: 100%;
     background-color: #FFFFFF;
     text-align: center;
 }
