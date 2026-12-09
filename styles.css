@@ -11,7 +11,7 @@ body {
     margin: 0 auto;
     padding: 20px;
     max-width: 100%;
-    background-color: #FFFFFF;
+    background-color: #B4DA61;
     text-align: center;
     font-family: 'Whimsy', 'Roboto', sans-serif;
 }
@@ -21,6 +21,7 @@ header {
     flex-direction: column;
     align-items: center;
     padding: 20px;
+    border: 7px solid #954B7A;
 }
 
 header h1 {
@@ -28,19 +29,22 @@ header h1 {
     flex-direction: column;
     align-items: center;
     padding: 20px;
+    font-family: 'Whimsy';
+    font-size: 2.3em;
 }
 
 header h2 {
-    font-size: 1.3rem;
+    font-family: 'Whimsy';
+    font-size: 1.7rem;
     font-weight: normal;
     max-width: 750px;
     margin: 10px auto 25px;
 }
 
-main {
+#main {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: stretch;
     gap: 30px;
     width: 100%;
     margin: 0 auto;
@@ -53,16 +57,27 @@ main {
     align-items: center;
     justify-content: space-around;
     gap: 30px;
+    margin: 30px;
     width: 90%;
     max-width: 1000px;
     min-height: 250px;
     padding: 25px;
+    border: 2px solid black;
     border-radius: 30px;
     background-color: #771ADB;
 }
 
+#first {
+    align-self: flex-start;
+}
+
 #second {
+    align-self: flex-end;
     flex-direction: row-reverse;
+}
+
+#third {
+    align-self: flex-start;
 }
 
 #first img,
@@ -78,12 +93,14 @@ main {
 #second p,
 #third p {
     flex: 1;
-    font-size: 1.15rem;
+    font-family: 'Roboto';
+    font-size: 1.3rem;
     line-height: 1.7;
     padding: 10px;
 }
 
 body > h3 {
+    font-family: 'Whimsy';
     font-size: 1.7rem;
     margin: 40px auto 20px;
 }
@@ -105,6 +122,7 @@ nav {
     max-width: 800px;
     margin: 0 auto 40px;
     padding: 20px;
+    border: 7px solid #954B7A;
 }
 
 nav h3:nth-of-type(1) {
@@ -128,6 +146,7 @@ nav a:nth-of-type(2) {
 }
 
 nav h3 {
+    font-family: 'Whimsy';
     font-size: 1.6rem;
     margin: 0;
 }
